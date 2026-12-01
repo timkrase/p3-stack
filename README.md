@@ -13,9 +13,9 @@ pstack is poteto's answer to AI slop code. It turns an agent into an engineering
 
 ## This fork
 
-This fork updates [uzairansaruzi/p3-stack](https://github.com/uzairansaruzi/p3-stack) to pstack **0.15.43**. [UPSTREAM.json](UPSTREAM.json) records the exact source commit and every included or excluded skill and agent file. T3 retains its own delegation, model discovery, PR watching, scheduling, and browser tools. Upstream installation adapters, PR pollers, and orchestration scripts are not installed.
+This fork updates [uzairansaruzi/p3-stack](https://github.com/uzairansaruzi/p3-stack) to pstack **0.15.50**. [UPSTREAM.json](UPSTREAM.json) records the exact source commit and every included or excluded skill and agent file. T3 retains its own delegation, model discovery, PR watching, scheduling, and browser tools. Upstream installation adapters, PR pollers, and orchestration scripts are not installed.
 
-New skills include `/ketchup-video`, `/ketchup`, `/sharpen`, `/in-your-own-words`, `/create-formal-verification-skill`, `/maintain-formal-verification-skill`, and `/statechart`.
+New skills include `/ketchup-video`, `/ketchup`, `/sharpen`, `/in-your-own-words`, `/create-formal-verification-skill`, `/maintain-formal-verification-skill`, `/statechart`, and `/reframe`.
 
 ## Install
 
@@ -39,7 +39,7 @@ cd p3-stack
 
 ## Skills
 
-architect, arena, automate-me, benchmark-checklist, blast-radius, bro, correct, create-formal-verification-skill, create-verification-skill, figure-it-out, how, in-your-own-words, interrogate, ketchup, ketchup-video, maintain-formal-verification-skill, maintain-verification-skill, make-bot-ui, no-comments, p3-help, recall, reflect, setup-p3, sharpen, show-me-your-work, statechart, swarm, tdd, teach, technical-writing, typescript-best-practices, unslop, why.
+architect, arena, automate-me, benchmark-checklist, blast-radius, bro, correct, create-formal-verification-skill, create-verification-skill, figure-it-out, how, in-your-own-words, interrogate, ketchup, ketchup-video, maintain-formal-verification-skill, maintain-verification-skill, make-bot-ui, no-comments, p3-help, recall, reframe, reflect, setup-p3, sharpen, show-me-your-work, statechart, swarm, tdd, teach, technical-writing, typescript-best-practices, unslop, why.
 
 ## Principles
 
